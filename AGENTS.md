@@ -22,3 +22,10 @@ Lo trabajan juntos Codex y Claude, así que sigan estas reglas para no pisarse.
 6. **Unidades:** Sistema Internacional, salvo que el usuario indique otra cosa.
    Escribe siempre las unidades junto a cada valor.
 7. Los marcadores que el usuario debe llenar van entre dobles llaves: `{{NOMBRE_PROYECTO}}`.
+
+## Plantilla Word
+- El usuario edita en **Word** y entrega en **PDF**.
+- La plantilla `memoria-de-calculo/plantilla/memoria-de-calculo.docx` se genera con
+  `node memoria-de-calculo/plantilla/generar_plantilla.js`. Cambia colores, fuentes y
+  secciones en ese script (sección `ESTILO`) y vuelve a generar; no edites el .docx a mano.
+- `memoria-de-calculo.md` queda solo como referencia del contenido.
